@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KILANGI - Timeless Jewelry</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <p>Free Shipping on Orders Above ₹5,000 | 14 Days Easy Return</p>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="search-bar">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="Search for products...">
+            </div>
+            <div class="logo">
+                <div class="logo-icon">K</div>
+                <h1>KILANGI</h1>
+            </div>
+            <div class="header-icons">
+                <i class="fas fa-user"></i>
+                <i class="fas fa-heart"></i>
+                <i class="fas fa-shopping-bag"></i>
+            </div>
+        </div>
+        <nav class="navbar">
+            <button class="navbar-toggle" id="navbarToggle" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul id="navbarMenu">
+                <li><a href="#">All Jwellery</a></li>
+                <li><a href="#">Gold</a></li>
+                <li><a href="#">Silver</a></li>
+                <li><a href="#">Gifting</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-left">
+                <div class="hero-image-left">
+                    <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=800&h=600&fit=crop"
+                        alt="Gold Necklace" class="hero-bg-image">
+                    <div class="hero-content">
+                        <h2>Because You Deserve to Feel Timeless.</h2>
+                        <button class="btn-primary">Shop Now <i class="fas fa-arrow-right"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-right">
+                <div class="hero-image-right">
+                    <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=800&h=600&fit=crop"
+                        alt="Gold Bracelet" class="hero-bg-image">
+                </div>
+            </div>
+        </div>
+        <div class="hero-features">
+            <div class="feature-item">
+                <i class="fas fa-gem"></i>
+                <p>Anti Fade Polish</p>
+            </div>
+            <div class="feature-item">
+                <i class="fas fa-infinity"></i>
+                <p>Timeless Design</p>
+            </div>
+            <div class="feature-item">
+                <i class="fas fa-feather"></i>
+                <p>Lightweight Comfort</p>
+            </div>
+            <div class="feature-item">
+                <i class="fas fa-star"></i>
+                <p>Modern Vibe</p>
+            </div>
+        </div>
+    </section>
+
+   
+    <section class="bestseller-section">
+        <h2 class="section-title script-font">Explore Our Timeless Bestseller</h2>
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="rings">Rings</button>
+            <button class="filter-btn" data-filter="earrings">Earrings</button>
+            <button class="filter-btn" data-filter="necklaces">Necklaces</button>
+            <button class="filter-btn" data-filter="bracelets">Bracelets</button>
+            <button class="filter-btn" data-filter="bangles">Bangles</button>
+        </div>
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=400&h=500&fit=crop"
+                        alt="Gold Diamond Ring">
+                </div>
+                <h3>The Oval Pave Gold Ring</h3>
+                <p class="price">₹79,999</p>
+                <div class="color-swatches">
+                    <span class="swatch gold"></span>
+                    <span class="swatch silver"></span>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?w=400&h=500&fit=crop"
+                        alt="Gold Diamond Ring">
+                </div>
+                <h3>The Oval Pave Gold Ring</h3>
+                <p class="price">₹79,999</p>
+                <div class="color-swatches">
+                    <span class="swatch gold"></span>
+                    <span class="swatch silver"></span>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=400&h=500&fit=crop"
+                        alt="Gold Diamond Ring">
+                </div>
+                <h3>The Oval Pave Gold Ring</h3>
+                <p class="price">₹79,999</p>
+                <div class="color-swatches">
+                    <span class="swatch gold"></span>
+                    <span class="swatch silver"></span>
+                </div>
+            </div>
+        </div>
+        <button class="btn-secondary">Shop Bestsellers <i class="fas fa-arrow-right"></i></button>
+    </section>
+
+   
+    <section class="recently-viewed">
+        <h2 class="section-title">Recently Viewed</h2>
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=400&h=500&fit=crop"
+                        alt="Gold Diamond Ring">
+                </div>
+                <h3>The Oval Pave Gold Ring</h3>
+                <p class="price">₹79,999</p>
+                <div class="color-swatches">
+                    <span class="swatch gold"></span>
+                    <span class="swatch silver"></span>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?w=400&h=500&fit=crop"
+                        alt="Gold Diamond Ring">
+                </div>
+                <h3>The Oval Pave Gold Ring</h3>
+                <p class="price">₹79,999</p>
+                <div class="color-swatches">
+                    <span class="swatch gold"></span>
+                    <span class="swatch silver"></span>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=400&h=500&fit=crop"
+                        alt="Gold Diamond Ring">
+                </div>
+                <h3>The Oval Pave Gold Ring</h3>
+                <p class="price">₹79,999</p>
+                <div class="color-swatches">
+                    <span class="swatch gold"></span>
+                    <span class="swatch silver"></span>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=400&h=500&fit=crop"
+                        alt="Gold Diamond Ring">
+                </div>
+                <h3>The Oval Pave Gold Ring</h3>
+                <p class="price">₹79,999</p>
+                <div class="color-swatches">
+                    <span class="swatch gold"></span>
+                    <span class="swatch silver"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="gift-notes-section">
+        <h2 class="section-title">Make It Extra Special with Personalised Gift Notes</h2>
+        <div class="gift-images-grid">
+            <div class="gift-image img1">
+                <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=600&h=600&fit=crop"
+                    alt="Jewelry Model">
+            </div>
+            <div class="gift-image img2">
+                <img src="https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=600&h=600&fit=crop"
+                    alt="Gold Ring">
+            </div>
+            <div class="gift-image img3">
+                <img src="https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=600&h=600&fit=crop"
+                    alt="Gold Ring">
+            </div>
+            <div class="gift-image img4">
+                <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=600&h=600&fit=crop"
+                    alt="Jewelry Collection">
+            </div>
+        </div>
+        <div class="gift-buttons">
+            <button class="btn-primary">Shop Now <i class="fas fa-arrow-right"></i></button>
+            <button class="btn-primary">Gift Cards</button>
+        </div>
+    </section>
+
+    <section class="promo-banners">
+        <div class="promo-banner promo-left">
+            <img src="https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=800&h=600&fit=crop"
+                alt="Winter Collection" class="promo-bg-image">
+            <div class="promo-content">
+                <h3>Winter Love Has Arrived.</h3>
+                <button class="btn-primary">Shop New Arrivals <i class="fas fa-arrow-right"></i></button>
+            </div>
+        </div>
+        <div class="promo-banner promo-right">
+            <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=800&h=600&fit=crop"
+                alt="Lab Grown Jewelry" class="promo-bg-image">
+            <div class="promo-content">
+                <h3>Introducing Lab Grown Silver and Gold</h3>
+                <button class="btn-primary">Shop Our Story <i class="fas fa-arrow-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Explore Collection Section -->
+    <section class="explore-collection">
+        <h2 class="section-title">Explore Our Collection</h2>
+        <div class="collection-scroll">
+            <div class="collection-item">
+                <div class="collection-image">
+                    <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=300&h=350&fit=crop"
+                        alt="Rings">
+                </div>
+                <p>Rings</p>
+            </div>
+            <div class="collection-item">
+                <div class="collection-image">
+                    <img src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?w=300&h=350&fit=crop"
+                        alt="Earrings">
+                </div>
+                <p>Earrings</p>
+            </div>
+            <div class="collection-item">
+                <div class="collection-image">
+                    <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=300&h=350&fit=crop"
+                        alt="Pendants">
+                </div>
+                <p>Pendants</p>
+            </div>
+            <div class="collection-item">
+                <div class="collection-image">
+                    <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=300&h=350&fit=crop"
+                        alt="Bracelets">
+                </div>
+                <p>Bracelets</p>
+            </div>
+            <div class="collection-item">
+                <div class="collection-image">
+                    <img src="https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=300&h=350&fit=crop"
+                        alt="Necklaces">
+                </div>
+                <p>Necklaces</p>
+            </div>
+            <div class="collection-item">
+                <div class="collection-image">
+                    <img src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?w=300&h=350&fit=crop"
+                        alt="Bangles">
+                </div>
+                <p>Bangles</p>
+            </div>
+            <div class="collection-item">
+                <div class="collection-image">
+                    <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=300&h=350&fit=crop"
+                        alt="Accessories">
+                </div>
+                <p>Accessories</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gifts Section -->
+    <section class="gifts-section">
+        <h2 class="section-title">Gifts That Celebrate Every Moment</h2>
+        <p class="section-subtitle">Find the perfect gift for every occasion, big or small, with our exquisite jewelry.
+        </p>
+        <div class="gifts-grid">
+            <div class="gift-card">
+                <div class="gift-card-image img-birthday">
+                    <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=500&h=400&fit=crop"
+                        alt="Birthday Gift">
+                </div>
+                <div class="gift-card-content">
+                    <h3>BIRTHDAY</h3>
+                    <p>Celebrate their special day with a gift that shines as bright as they do.</p>
+                    <button class="btn-link">Shop Birthday Gifts <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+            <div class="gift-card">
+                <div class="gift-card-image img-anniversary">
+                    <img src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?w=500&h=400&fit=crop"
+                        alt="Anniversary Gift">
+                </div>
+                <div class="gift-card-content">
+                    <h3>ANNIVERSARY</h3>
+                    <p>Mark your enduring love with a timeless piece that symbolizes your journey.</p>
+                    <button class="btn-link">Shop Anniversary Gifts <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+            <div class="gift-card">
+                <div class="gift-card-image img-engagement">
+                    <img src="https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=500&h=400&fit=crop"
+                        alt="Engagement Gift">
+                </div>
+                <div class="gift-card-content">
+                    <h3>ENGAGEMENT</h3>
+                    <p>Begin your forever with a symbol of commitment and everlasting beauty.</p>
+                    <button class="btn-link">Shop Engagement Gifts <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </div>
+        <button class="btn-secondary">Explore More Collection <i class="fas fa-arrow-right"></i></button>
+    </section>
+
+    
+    <section class="every-shape-section">
+        <div class="every-shape-container">
+            <div class="shape-image">
+                <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=700&h=600&fit=crop"
+                    alt="Jewelry Collection">
+            </div>
+            <div class="shape-content">
+                <h2 class="section-title">Every Shape. Every Sparkle.</h2>
+                <p>Every piece we create is a story of artisanal excellence, handcrafted with passion, guided by our
+                    promise.</p>
+                <p>From ethically sourced materials to sustainable practices, we believe true beauty shines brightest
+                    when it's made responsibly.</p>
+                <button class="btn-link">Learn More <i class="fas fa-arrow-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Future Section -->
+    <section class="future-section">
+        <div class="future-container">
+            <div class="future-image">
+                <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=700&h=600&fit=crop"
+                    alt="Diamonds">
+            </div>
+            <div class="future-content">
+                <h2 class="section-title">Not Just A Trend. It's The Future.</h2>
+                <p>We're dedicated to crafting exquisite jewelry with ethically sourced materials and sustainable
+                    practices.</p>
+                <div class="features-grid">
+                    <div class="feature-box">
+                        <i class="fas fa-certificate"></i>
+                        <p>925 Sterling Silver</p>
+                    </div>
+                    <div class="feature-box">
+                        <i class="fas fa-gem"></i>
+                        <p>Certified Diamonds</p>
+                    </div>
+                    <div class="feature-box">
+                        <i class="fas fa-leaf"></i>
+                        <p>Ethically Sourced</p>
+                    </div>
+                    <div class="feature-box">
+                        <i class="fas fa-sync-alt"></i>
+                        <p>Free 14 Days Return & Exchange</p>
+                    </div>
+                    <div class="feature-box">
+                        <i class="fas fa-pencil-alt"></i>
+                        <p>Customize Designs</p>
+                    </div>
+                    <div class="feature-box">
+                        <i class="fas fa-truck"></i>
+                        <p>2-5 Days Delivery</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <h2 class="section-title">Voices of Our Happy Customer</h2>
+        <p class="section-subtitle">Read what our customers have to say about their experience with Kilangi jewelry.</p>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="testimonial-image">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&h=150&fit=crop&crop=face"
+                        alt="Customer">
+                </div>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-quote">"So pretty!"</p>
+                <p class="testimonial-text">The quality and design exceeded my expectations. Absolutely love it!</p>
+                <p class="testimonial-author">- Kritika Mehta</p>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-image">
+                    <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop&crop=face"
+                        alt="Customer">
+                </div>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-quote">"So elegant!"</p>
+                <p class="testimonial-text">Perfect for special occasions. The craftsmanship is outstanding.</p>
+                <p class="testimonial-author">- Priya Sharma</p>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-image">
+                    <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150&h=150&fit=crop&crop=face"
+                        alt="Customer">
+                </div>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-quote">"So chic!"</p>
+                <p class="testimonial-text">Modern and timeless at the same time. Highly recommended!</p>
+                <p class="testimonial-author">- Ananya Patel</p>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-image">
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&h=150&fit=crop&crop=face"
+                        alt="Customer">
+                </div>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-quote">"So lovely!"</p>
+                <p class="testimonial-text">Received so many compliments. Worth every penny!</p>
+                <p class="testimonial-author">- Riya Singh</p>
+            </div>
+        </div>
+        <button class="btn-secondary">Read More Reviews <i class="fas fa-arrow-right"></i></button>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-icon">
+                <i class="fas fa-shipping-fast"></i>
+                <p>Free Shipping</p>
+            </div>
+            <div class="footer-icon">
+                <i class="fas fa-shield-alt"></i>
+                <p>Secure Payment</p>
+            </div>
+            <div class="footer-icon">
+                <i class="fas fa-headset"></i>
+                <p>24/7 Support</p>
+            </div>
+        </div>
+        <div class="footer-main">
+            <div class="footer-column footer-about">
+                <div class="logo">
+                    <div class="logo-icon">K</div>
+                    <h2>KILANGI</h2>
+                </div>
+                <p>We are dedicated to crafting exquisite jewelry with ethically sourced materials and sustainable
+                    practices. Every piece tells a story of artisanal excellence.</p>
+            </div>
+            <div class="footer-column">
+                <h3>Our Collection</h3>
+                <ul>
+                    <li><a href="#">Rings</a></li>
+                    <li><a href="#">Earrings</a></li>
+                    <li><a href="#">Pendants</a></li>
+                    <li><a href="#">Bracelets</a></li>
+                    <li><a href="#">Necklaces</a></li>
+                    <li><a href="#">Bangles</a></li>
+                    <li><a href="#">Solitaires</a></li>
+                    <li><a href="#">Gemstones</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Shipping</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Guides</h3>
+                <ul>
+                    <li><a href="#">Anniversary</a></li>
+                    <li><a href="#">Birthday</a></li>
+                    <li><a href="#">Engagement</a></li>
+                    <li><a href="#">Wedding</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 Kilangi. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
